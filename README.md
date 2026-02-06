@@ -1,13 +1,54 @@
-# OpenWeather React App
-<img width="1253" alt="Screen Shot 2019-07-13 at 11 09 27 PM" src="https://user-images.githubusercontent.com/8886330/61180005-bc6d5b80-a5c3-11e9-8ca1-9505531a6b43.png">
+# Weather Dashboard (React)
+
+A modern dashboard-style weather app built with **React (CRA)** + **Tailwind CSS**, powered by **Open‑Meteo** APIs.
+
+## Features
+
+- **Dashboard-first UI** (no initial “form screen”)
+- **Location search w/ autocomplete** (Open‑Meteo Geocoding)
+  - Selecting a suggestion **auto-loads** weather results
+- **Auto-request geolocation on first load**
+  - If location is allowed, weather loads immediately
+  - If denied, the app stays in the empty state (“Search for a location…”)
+- **°F / °C unit toggle**
+  - Fahrenheit is the default
+  - Unit changes update **all temperatures instantly and consistently**
+- **Hourly forecast pagination**
+  - Responsive hours-per-page (mobile vs desktop)
+- **Loading skeleton** that matches the dashboard layout
+- **Custom SVG icon set** for weather conditions + details
+- **SVG background** (`public/images/layered-peaks-haikei.svg`)
+
+## Accessibility
+
+- Search autocomplete uses **combobox/listbox** semantics with keyboard navigation:
+  - Arrow keys navigate suggestions
+  - Enter selects
+  - Escape closes
+- Loading state uses `aria-busy` and the empty/error message uses `aria-live`
+
+## Tech Stack
+
+- **React 18** (Create React App)
+- **Tailwind CSS**
+- **Open‑Meteo APIs**
+  - Forecast + Geocoding + Reverse Geocoding
+
+## Getting Started
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-## Available Scripts
+### Install
 
-In the project directory, you can run:
+```bash
+npm install
+```
 
-### `npm start`
+### Run (dev)
+
+```bash
+npm start
+```
 
 Runs the app in the development mode.<br>
 Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
@@ -15,12 +56,20 @@ Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 The page will reload if you make edits.<br>
 You will also see any lint errors in the console.
 
-### `npm test`
+### Test
+
+```bash
+npm test
+```
 
 Launches the test runner in the interactive watch mode.<br>
 See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-### `npm run build`
+### Build
+
+```bash
+npm run build
+```
 
 Builds the app for production to the `build` folder.<br>
 It correctly bundles React in production mode and optimizes the build for the best performance.
